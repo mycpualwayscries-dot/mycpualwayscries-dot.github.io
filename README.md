@@ -25,4 +25,5 @@ Apparently, programming is like giving instructions to an ultra-strict stickler 
 What a high-maintenance partner. If I were dealing with some annoying middle-aged guy, I'd definitely want to punch him. 
 
 ...Then again, when I imagine myself repeatedly handing in paperwork to a cold, elite beauty, only for her to reject it every single time with a condescending glare—suddenly, I'm super fired up. This actually sounds kind of fun! 😊
+
 <img width="233" height="301" alt="イラスト1" src="https://github.com/user-attachments/assets/c212511b-bf6d-4205-89be-2c6cad9e0dc9" />
