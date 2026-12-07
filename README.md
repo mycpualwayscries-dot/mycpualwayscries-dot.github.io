@@ -15,6 +15,8 @@ While studying binary numbers, I got the logic—it carries over at 2, then at 4
 
 Still, I now understand how my beloved elite beauty counts. Just learned one more secret about her...
 
+<img width="233" height="301" alt="イラスト2" src="https://github.com/user-attachments/assets/c5c9574c-6f96-4138-89cd-38a35f47f46b" />
+
 
 ## 2026-12-06 - Day 2: My Computer is a Strict, Elite Beauty!
 
